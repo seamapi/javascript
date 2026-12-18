@@ -80,7 +80,7 @@
   },
   "dependencies": {
     "@seamapi/cli": "0.60.0",
-    "@seamapi/http": "2.61.0",
+    "@seamapi/http": "2.64.0",
     "@seamapi/webhook": "1.8.0"
   },
   "devDependencies": {
