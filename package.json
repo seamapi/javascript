@@ -79,8 +79,8 @@
     "esbuild@0.28.2": true
   },
   "dependencies": {
-    "@seamapi/cli": "0.60.0",
-    "@seamapi/http": "2.64.0",
+    "@seamapi/cli": "0.70.0",
+    "@seamapi/http": "2.67.0",
     "@seamapi/webhook": "1.8.0"
   },
   "devDependencies": {
